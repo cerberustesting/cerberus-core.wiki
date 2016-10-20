@@ -1,1 +1,1 @@
-Welcome to the Cerberus wiki!
+Welcome to the Cerberus wiki !
